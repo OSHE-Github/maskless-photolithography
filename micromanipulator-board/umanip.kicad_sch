@@ -19257,10 +19257,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "608e30f2-0213-411c-aa0d-4aea385e3004")
 		(property "Reference" "U1"
-			(at 207.01 181.61 0)
+			(at 225.552 184.658 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19270,7 +19269,7 @@
 			)
 		)
 		(property "Value" "STM32C542RCT6"
-			(at 207.01 179.07 0)
+			(at 225.552 182.118 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

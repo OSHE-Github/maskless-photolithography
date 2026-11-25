@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -74,9 +74,29 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.0,
+          "width": 0.25
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.0,
+          "width": 0.313
+        },
+        {
+          "gap": 0.25,
+          "via_gap": 0.0,
+          "width": 0.313
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_issues|140500000|49790000|14c929d7-cd78-4d08-82ce-8278d23c4884|00000000-0000-0000-0000-000000000000",
+          "Footprint is in different library"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -216,6 +236,7 @@
         0.0,
         0.2,
         0.25,
+        0.313,
         0.5,
         1.5,
         2.0,
