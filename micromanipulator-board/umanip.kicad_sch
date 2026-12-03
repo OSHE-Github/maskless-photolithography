@@ -7591,7 +7591,7 @@
 		)
 		(uuid "fc6f3f66-ea9e-476a-955a-f76c824abf73")
 	)
-	(text "TODO:\nCreate Driver Footprint \nAssign Footprints on Missing Components\nFind Capacitors meeting requirements:\n1. STM32 POWER Cap\n2. STepper Cap Ripple-Current Rating \nFind Resistor that meets power Requirement:\n1. LED +12V Res\nDetermine what Molex Connectors to use:\n1. Motor Inputs (WATCH CURRENT RATINGS)\n\n"
+	(text "\n"
 		(exclude_from_sim no)
 		(at 341.376 225.044 0)
 		(effects
