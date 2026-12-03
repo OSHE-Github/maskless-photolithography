@@ -120,7 +120,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -3964,7 +3963,7 @@
 				)
 			)
 		)
-		(property "Digikey" "732-8789-1-ND"
+		(property "Digikey" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9005,7 +9004,7 @@
 				)
 			)
 		)
-		(property "Digikey" "732-8789-1-ND"
+		(property "Digikey" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11524,7 +11523,7 @@
 				)
 			)
 		)
-		(property "Digikey" "732-8789-1-ND"
+		(property "Digikey" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14930,7 +14929,7 @@
 				)
 			)
 		)
-		(property "Digikey" "732-8789-1-ND"
+		(property "Digikey" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
