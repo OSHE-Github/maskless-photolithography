@@ -2549,16 +2549,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 123.19) (xy 220.98 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f01902d-9cd3-4ccc-a18b-973f7fec0c49")
-	)
-	(wire
-		(pts
 			(xy 360.68 69.85) (xy 355.6 69.85)
 		)
 		(stroke
@@ -2616,16 +2606,6 @@
 			(type default)
 		)
 		(uuid "1762c8c0-ff95-437d-b372-6b1ea8974bc4")
-	)
-	(wire
-		(pts
-			(xy 245.11 128.27) (xy 242.57 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "195f43bd-f261-4de0-b478-a45255bbc92f")
 	)
 	(wire
 		(pts
@@ -2849,16 +2829,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 120.65) (xy 236.22 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "394e897d-0dc1-48b4-a7fc-b8b1eed9bcb9")
-	)
-	(wire
-		(pts
 			(xy 360.68 80.01) (xy 339.09 80.01)
 		)
 		(stroke
@@ -3059,6 +3029,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 62.23) (xy 195.58 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af3c3ac-4a6a-42e1-a36a-3fdec25f6a83")
+	)
+	(wire
+		(pts
 			(xy 220.98 135.89) (xy 220.98 138.43)
 		)
 		(stroke
@@ -3219,16 +3199,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 67.31) (xy 220.98 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "748ce2cc-e608-4338-86b5-b79bc6394151")
-	)
-	(wire
-		(pts
 			(xy 259.08 36.83) (xy 259.08 24.13)
 		)
 		(stroke
@@ -3266,16 +3236,6 @@
 			(type default)
 		)
 		(uuid "795bb819-5366-4c7f-bd7d-6756f35461a1")
-	)
-	(wire
-		(pts
-			(xy 196.85 63.5) (xy 180.34 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7981bae8-7f71-445b-b5d4-536f8f23e708")
 	)
 	(wire
 		(pts
@@ -3496,6 +3456,16 @@
 			(type default)
 		)
 		(uuid "9cc91704-7863-403a-a526-f5c27e411392")
+	)
+	(wire
+		(pts
+			(xy 236.22 120.65) (xy 252.73 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9da40b3f-d06b-4011-9e20-4d8087851e73")
 	)
 	(wire
 		(pts
@@ -3749,7 +3719,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 125.73) (xy 245.11 125.73)
+			(xy 181.61 125.73) (xy 252.73 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3799,16 +3769,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 48.26) (xy 220.98 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d03e8fcf-28db-4e78-8b44-055cde0a5098")
-	)
-	(wire
-		(pts
 			(xy 293.37 30.48) (xy 300.99 30.48)
 		)
 		(stroke
@@ -3836,6 +3796,16 @@
 			(type default)
 		)
 		(uuid "d438fdc1-d401-46ef-bf4a-86d39a840c44")
+	)
+	(wire
+		(pts
+			(xy 220.98 123.19) (xy 252.73 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d80f3b12-7ff1-4f17-9e1c-1bf75730e789")
 	)
 	(wire
 		(pts
@@ -3939,6 +3909,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 63.5) (xy 180.34 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb19318a-d8df-469b-b4dc-40b7f1428d47")
+	)
+	(wire
+		(pts
 			(xy 300.99 30.48) (xy 316.23 30.48)
 		)
 		(stroke
@@ -4039,6 +4019,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 128.27) (xy 252.73 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fee0133c-b050-49a9-8f28-43b0fc6a3dfa")
+	)
+	(wire
+		(pts
 			(xy 300.99 62.23) (xy 294.64 62.23)
 		)
 		(stroke
@@ -4079,7 +4069,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RZT0020A-MFG"
+		(property "Footprint" "LM65645:RZT0020A-MFG"
 			(at 115.57 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4375,7 +4365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm"
 			(at 180.34 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4533,7 +4523,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 190.246 133.604 90)
 			(hide yes)
 			(show_name no)
@@ -4690,7 +4680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DRL0006A_TEX"
+		(property "Footprint" "TLV62568DRLR:DRL0006A_TEX"
 			(at 316.23 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4863,7 +4853,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 192.7352 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5097,7 +5087,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
 			(at 73.66 35.306 0)
 			(hide yes)
 			(show_name no)
@@ -5150,7 +5140,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 245.11 123.19 0)
+		(at 257.81 123.19 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5161,7 +5152,7 @@
 		(fields_autoplaced yes)
 		(uuid "25b17acf-113e-4a2f-bdef-e4016f4b6514")
 		(property "Reference" "J1"
-			(at 245.745 115.57 0)
+			(at 257.175 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5171,7 +5162,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 245.745 118.11 0)
+			(at 257.175 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5180,8 +5171,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 245.11 123.19 0)
+		(property "Footprint" "litho:CONN_55660001-SD_04_MOL"
+			(at 257.81 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,7 +5183,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 123.19 0)
+			(at 257.81 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5194,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 245.11 123.19 0)
+			(at 257.81 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5267,7 +5258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "litho:SDCHA1V60451R2R"
 			(at 356.87 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5349,7 +5340,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 247.3452 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5428,7 +5419,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 323.596 92.456 90)
 			(hide yes)
 			(show_name no)
@@ -5588,7 +5579,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 221.9452 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5669,7 +5660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 260.096 40.894 90)
 			(hide yes)
 			(show_name no)
@@ -5748,7 +5739,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 330.2 40.3352 0)
 			(hide yes)
 			(show_name no)
@@ -5829,7 +5820,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 102.5652 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6064,7 +6055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 237.236 110.744 90)
 			(hide yes)
 			(show_name no)
@@ -6191,83 +6182,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 196.85 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d706b6f-d8c9-4962-8f3d-857c762a2ed5")
-		(property "Reference" "#PWR031"
-			(at 196.85 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 196.85 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 196.85 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2039c473-3a7d-4dc6-a6f7-b167eb2a5474")
-		)
-		(instances
-			(project "litho-power"
-				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 242.57 130.81 0)
 		(unit 1)
@@ -6378,7 +6292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 187.6552 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7000,7 +6914,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 307.086 44.704 90)
 			(hide yes)
 			(show_name no)
@@ -7082,7 +6996,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 76.5048 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7163,7 +7077,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 221.996 38.354 90)
 			(hide yes)
 			(show_name no)
@@ -7322,7 +7236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 300.6852 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7402,7 +7316,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "litho:CONN_55660001-SD_04_MOL"
 			(at 212.09 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7611,83 +7525,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 185.42 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "70059e45-76e0-49a1-9a62-9b56e8994714")
-		(property "Reference" "#PWR032"
-			(at 185.42 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 185.42 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 185.42 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "778f375a-bc29-4462-b32c-dd3c6e0bbdb1")
-		)
-		(instances
-			(project "litho-power"
-				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "TLV62568:TLV62568DBVR")
 		(at 314.96 64.77 0)
 		(unit 1)
@@ -7719,7 +7556,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DRL0006A_TEX"
+		(property "Footprint" "TLV62568DRLR:DRL0006A_TEX"
 			(at 314.96 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7815,7 +7652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 202.8952 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7897,7 +7734,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 174.9552 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -8055,7 +7892,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 182.626 137.414 90)
 			(hide yes)
 			(show_name no)
@@ -8098,83 +7935,6 @@
 			(project "litho-power"
 				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 271.78 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "85227bd2-9131-42a6-9cd6-89662a5f1010")
-		(property "Reference" "#PWR029"
-			(at 271.78 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 271.78 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 271.78 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2ce06745-d661-42d2-897e-f6a55d90f815")
-		)
-		(instances
-			(project "litho-power"
-				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
-					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -8253,6 +8013,84 @@
 			(project "litho-power"
 				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 271.78 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ea3f286-7844-4519-91e4-de3446e3d286")
+		(property "Reference" "#PWR02"
+			(at 271.78 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 271.78 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 271.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e92a18e-3ebf-4bc4-be03-c2d9a81345e3")
+		)
+		(instances
+			(project "litho-power"
+				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -8492,8 +8330,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 220.98 73.66 0)
+		(lib_id "power:+5V")
+		(at 185.42 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8501,9 +8339,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "aa749a11-2dc5-43b4-a390-8bcd68a9ce40")
-		(property "Reference" "#PWR039"
-			(at 220.98 80.01 0)
+		(fields_autoplaced yes)
+		(uuid "a960da53-03f0-438c-9d61-9691a8e6139a")
+		(property "Reference" "#PWR023"
+			(at 185.42 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8513,8 +8352,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 220.98 77.978 0)
+		(property "Value" "+5V"
+			(at 185.42 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8524,7 +8363,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 73.66 0)
+			(at 185.42 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8535,7 +8374,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 73.66 0)
+			(at 185.42 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8545,8 +8384,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 73.66 0)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 185.42 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8557,12 +8396,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b346146-4850-4b7e-b651-fa7f3937baf2")
+			(uuid "17572cb3-3e6c-4432-b7ed-9e1dd50030a0")
 		)
 		(instances
 			(project "litho-power"
 				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
-					(reference "#PWR039")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -8602,7 +8441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 260.0452 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8760,7 +8599,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 319.786 40.386 90)
 			(hide yes)
 			(show_name no)
@@ -8841,7 +8680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 247.396 39.624 90)
 			(hide yes)
 			(show_name no)
@@ -8923,7 +8762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 202.8952 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9082,7 +8921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 234.6452 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9163,7 +9002,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 91.186 47.244 90)
 			(hide yes)
 			(show_name no)
@@ -9206,6 +9045,84 @@
 			(project "litho-power"
 				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 195.58 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c29e62c2-23a3-47cb-b7f4-1b7fb906adae")
+		(property "Reference" "#PWR01"
+			(at 195.58 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 195.58 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 195.58 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30e90ba2-cb53-4915-ba6b-bd9e8e5d2531")
+		)
+		(instances
+			(project "litho-power"
+				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -9289,88 +9206,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 220.98 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c3214d15-40f7-421e-8dd2-1aa9faaa27a2")
-		(property "Reference" "C18"
-			(at 224.79 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "300uF"
-			(at 224.79 64.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 221.9452 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 220.98 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f949bd62-05fd-416c-bb98-247eb3fd35ba")
-		)
-		(pin "2"
-			(uuid "01220d78-81ae-4d45-ba64-589da4665f43")
-		)
-		(instances
-			(project "litho-power"
-				(path "/a8f8807e-f109-4db1-8e02-683637fcb4e5"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L")
 		(at 360.68 76.2 0)
 		(unit 1)
@@ -9404,7 +9239,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "litho:SDCHA1V60451R2R"
 			(at 360.68 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9563,7 +9398,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 309.626 96.774 90)
 			(hide yes)
 			(show_name no)
@@ -9722,7 +9557,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 340.0552 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9802,7 +9637,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 285.75 31.4452 0)
 			(hide yes)
 			(show_name no)
@@ -9960,7 +9795,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 96.2152 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10197,7 +10032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 221.9452 135.89 0)
 			(hide yes)
 			(show_name no)
