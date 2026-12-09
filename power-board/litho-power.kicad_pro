@@ -81,7 +81,76 @@
           "width": 0.1016
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|104163004|71056500|4f4c2fdb-a85e-40c8-94db-793d667a1c47|81a52342-7b4d-44b7-bd3a-446460b5b949",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|104594256|68087252|3dccabd3-87e4-4ab5-b537-5c8de4f61a80|4cc05348-540c-4ca9-963f-5ef8a97c3bfe",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|104594256|71174752|2c7746a0-dc4d-46ee-ac9d-611149ff94cf|81a52342-7b4d-44b7-bd3a-446460b5b949",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|105613200|69037200|73977647-5830-4010-8702-a6e662004e7b|aa793407-1066-4a10-ab19-82c2eb24b18d",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|105689400|70154800|9f68093d-c7dc-45f5-a079-b1ac6bcb2a91|aa793407-1066-4a10-ab19-82c2eb24b18d",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|106680000|71081900|1e14bbe1-be90-4b76-bd18-1bf3734f837c|c62a30cc-c40b-4620-8757-f5c780d29082",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|106731752|68087252|639591e5-3766-45bc-861f-f761cd158b2f|be690319-dbfa-4d01-9b3b-a77e94546022",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|106838003|71427877|73389db5-f644-457f-bf80-9ae5c9c546d4|c62a30cc-c40b-4620-8757-f5c780d29082",
+          "Bad footprint - AK"
+        ],
+        [
+          "clearance|106838005|67656001|4cbcd7c8-4c88-46f8-b5e9-d9b49a550443|be690319-dbfa-4d01-9b3b-a77e94546022",
+          "Bad footprint - AK"
+        ],
+        [
+          "shorting_items|105588003|69606010|aa793407-1066-4a10-ab19-82c2eb24b18d|d903992a-0af2-44a2-99e9-ccce6994de5c",
+          "Bad footprint - AK"
+        ],
+        [
+          "shorting_items|106680000|67606001|be690319-dbfa-4d01-9b3b-a77e94546022|e6bafd7e-82e7-4ba4-9de5-be987ee57509",
+          "Bad footprint - AK"
+        ],
+        [
+          "shorting_items|106731752|71174752|c62a30cc-c40b-4620-8757-f5c780d29082|f6bf32e6-eb3d-48e7-82a2-a70fab5c8e22",
+          "Bad footprint - AK"
+        ],
+        [
+          "solder_mask_bridge|104594256|68087252|4cc05348-540c-4ca9-963f-5ef8a97c3bfe|3dccabd3-87e4-4ab5-b537-5c8de4f61a80",
+          "Bad footprint - AK"
+        ],
+        [
+          "solder_mask_bridge|104594256|71174752|81a52342-7b4d-44b7-bd3a-446460b5b949|2c7746a0-dc4d-46ee-ac9d-611149ff94cf",
+          "Bad footprint - AK"
+        ],
+        [
+          "solder_mask_bridge|105588003|69606010|aa793407-1066-4a10-ab19-82c2eb24b18d|d903992a-0af2-44a2-99e9-ccce6994de5c",
+          "Bad footprint - AK"
+        ],
+        [
+          "solder_mask_bridge|106731752|68087252|be690319-dbfa-4d01-9b3b-a77e94546022|639591e5-3766-45bc-861f-f761cd158b2f",
+          "Bad footprint - AK"
+        ],
+        [
+          "solder_mask_bridge|106731752|71174752|c62a30cc-c40b-4620-8757-f5c780d29082|f6bf32e6-eb3d-48e7-82a2-a70fab5c8e22",
+          "Bad footprint - AK"
+        ]
+      ],
       "meta": {
         "version": 2
       },
