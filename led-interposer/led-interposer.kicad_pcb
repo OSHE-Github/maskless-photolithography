@@ -1655,7 +1655,7 @@
 		(layer "Edge.Cuts")
 		(uuid "2b10c85a-9cda-4b79-ab8c-40a2d7d4386b")
 	)
-	(gr_text "ALUMINIUM PCB\n\nHASL, 1 OZ COPPER\n\nONLY FRONT COPPER NO BACK SIDE COPPER"
+	(gr_text "ALUMINIUM PCB\n\nHASL, 1 OZ COPPER\n\nONLY FRONT COPPER NO BACK SIDE COPPER\n(when exporting in kicad delete backside gerber layers manually after export)"
 		(at 192.3796 68.6054 0)
 		(layer "Cmts.User")
 		(uuid "8a7acc4d-4d82-4146-824a-3acf92c35fc9")

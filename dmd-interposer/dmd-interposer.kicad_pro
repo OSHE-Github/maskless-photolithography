@@ -162,7 +162,7 @@
         "min_track_width": 0.1016,
         "min_via_annular_width": 0.0254,
         "min_via_diameter": 0.0254,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -215,7 +215,9 @@
       "track_widths": [
         0.0,
         0.1016,
+        0.121412,
         0.127,
+        0.150876,
         0.254,
         0.381
       ],
@@ -540,6 +542,13 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "DMD_HS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -547,7 +556,16 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "DMD_HS",
+        "pattern": "*_N"
+      },
+      {
+        "netclass": "DMD_HS",
+        "pattern": "*_P"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
