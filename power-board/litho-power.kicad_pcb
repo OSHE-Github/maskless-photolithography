@@ -7,6 +7,13 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "LITHO POWER")
+		(date "2026-12-10")
+		(rev "v1")
+		(company "MTU OPEN SOURCE HARDWARE ENTERPRISE")
+		(comment 1 "Author: Preston Butcher")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
