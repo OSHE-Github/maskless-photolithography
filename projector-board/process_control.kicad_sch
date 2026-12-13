@@ -9018,6 +9018,17 @@
 				)
 			)
 		)
+		(property "Digikey" "311-1085-1-ND"
+			(at 96.52 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e2df676-6182-444b-b36f-e9e071a42045")
 		)
@@ -12878,6 +12889,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 130.81 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "311-1085-1-ND"
 			(at 130.81 115.57 0)
 			(hide yes)
 			(show_name no)

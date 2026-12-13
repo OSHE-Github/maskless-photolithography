@@ -9935,7 +9935,7 @@
 				)
 			)
 		)
-		(property "Digikey" "311-1085-1-ND "
+		(property "Digikey" ""
 			(at 148.59 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -13877,7 +13877,7 @@
 				)
 			)
 		)
-		(property "Digikey" "311-1085-1-ND "
+		(property "Digikey" ""
 			(at 143.51 105.41 90)
 			(hide yes)
 			(show_name no)

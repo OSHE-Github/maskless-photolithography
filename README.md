@@ -1,11 +1,70 @@
 # Maskless Photolithography
 
-*･゜ﾟ･*:.｡..｡.:*･'(*ﾟ▽ﾟ*)'･*:.｡. .｡.:*･゜ﾟ･*
+In-progress attempt to create an open source maskless lithography system for less than 1500 USD. We are wrapping up the design stage are are about to start constructing a prototype.
 
-## Copyright
+## ⚠️Operational Hazards ⚠️
+Like all lithography systems, this device emits UV light. Do not look at UV light as it may be harmful to your eyes. Additionally, do not look at the output of the objective under any circumstances. The intensity may be high enough to cause damage regardless of the wavelength.
 
-- All code is licensed under the GPL 3.0 or later. You can view a copy of this license in LICENSE.code
+Note that while the primary UV LED has a peak at 405nm which is generally considered to be visible, the profile of this LED is such that it can emit light as low as 370nm (but at a much lower intensity).
+
+## ⚠️ESD Hazard ⚠️
+A large number of components on this device are sensitive to ESD, particularly the LEDs and DMD chipset. Note that only external ports such as the USB and power supply have ESD protection diodes. You should wear a wristband or ESD shoes when assembling the project.
+
+## Project Sponsor & Acknowledgments
+- Our budget was primarily sponsored by the [General Motors Enterprise Manufacturing Initiative](https://www.mtu.edu/enterprise/involved/enterprise-manufacturing-initiative/).
+- We also used free samples which were provided by [Neoconix](https://neoconix.com/) and [Molex](https://www.molex.com/).
+- Our lab space is provided by the Michigan Tech ECE Department
+
+![GM Foundation Logo](https://www.mtu.edu/enterprise/involved/enterprise-manufacturing-initiative/images/gm-logo-350sidebar.jpg)
+
+## Repository Overview
+Our project is outlined as follows:
+- `projector-board`: PCB which contains the main projector control chipset
+- `led-interposer`: Aluminium PCB which contains the prjector LEDs
+- `dmd-interposer`: PCB for the DMD to be mounted to.
+- `micromanipulator-board`: Board which contains the control circuitry for the micro manipulator.
+- `power-board`: Contains a few buck converters to step down to logic levels
+- `litho-part-lib`: KiCAD Library for non-standard parts used in this project.
+
+TODO: ADD OPTICAL SIMULATIONS
+
+A brief overview about how the different PCBs connect:
+![Block Diagram Showcasing How the different PCBs Connect](./docs/electronics-block-diagram.png)
+
+Mechanical Design was conducted using OnShape and can be found at:
+TODO: PUT LINK HERE
+
+## Documentation
+
+Usage documentation will be provided in the repository once the project is complete.
+
+TODO: ADD LINK TO MICROMANIPULATOR CALCULATIONS HERE
+
+### Bill of Materials
+
+We use google sheets to track our BOM. It can be found [here](https://docs.google.com/spreadsheets/d/1Og36Nu4-EQ78-ACEfe_htZpwiX-J9JZkzaQN42hvYkY/edit?gid=268323435#gid=268323435). Please email the authors for a CSV or XLSX export if you are not willing to run non-free javascript.
+
+## Project Authors
+- Andrew Kroll <[ajkroll@mtu.edu](mailto:ajkroll@mtu.edu)>
+- Seth Gabory
+- Brandon Lam
+- Preston Butcher
+- Isaac Pontier
+
+### Copyright
+
+Copyright (C) 2026 Maskless Lihography Authors
+
+- All code and simulations are licensed under the GPL 3.0 or later. You can view a copy of this license in LICENSE.code.
 - All hardware computer aided design "CAD files" are licensed under the CERN-OHL-S license. A copy of this license can be found in LICENSE.cad
-- Some footprints are provided by the manufacturer or a third party source. They are licensed under their respective licenses.
+    - All kicad, STEP, FreeCAD, etc files are covered by this license
+- Some footprints are provided by the manufacturer or a third party source. They are licensed under their respective licenses. Mainly the Ultralibrarian, SnapMedia, and TI Terms of Service. Note that the DLP series footprints were modified by us and our modifications are released under the CERN-OHL-S license except where the provisions conflict with TI Terms of Service.
+    - All of these files are located in the `litho-part-lib` directory
 
-Which licenses apply to which files will be clarified in a later commit. If you have questions please contact us.
+If you are unsure please contact the project authors
+
+### Additional Credits
+
+Our design incorporates elements inspired by:
+- [Carnegie Mellon Hacker Fab Stepper v2.1](https://docs.hackerfab.org/home/fab-toolkit/lithography-stepper/lithography-stepper-v2.1+-build): General concept and DMD Selection.
+- [Open MLA Faos MLA](https://codeberg.org/openMLA/faos-MLA): Starting point for the optics train
