@@ -8945,6 +8945,17 @@
 				)
 			)
 		)
+		(property "Digikey" "541-5.10KCCT-ND"
+			(at 288.29 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "663ac1d1-c5ae-4316-847a-ada90a7521ea")
 		)
@@ -9060,7 +9071,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 259.08 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9115,6 +9126,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 259.08 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 259.08 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -9385,6 +9407,17 @@
 				)
 			)
 		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
+			(at 204.47 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "73164334-1eee-4554-a848-3df73c7f51e5")
 		)
@@ -9476,6 +9509,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 229.87 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "311-33.0KCRCT-ND"
 			(at 229.87 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -9665,6 +9709,17 @@
 				)
 			)
 		)
+		(property "Digikey" "RNCP0805FTD10K0CT-ND"
+			(at 284.48 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d4c26e2c-e022-4e06-9a8c-18da9c334dd5")
 		)
@@ -9756,6 +9811,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 284.48 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "RNCP0805FTD10K0CT-ND"
 			(at 284.48 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9859,6 +9925,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 148.59 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "311-1085-1-ND "
 			(at 148.59 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -10041,6 +10118,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 248.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "1276-CL21A475KPFNNNFCT-ND"
 			(at 248.92 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10595,7 +10683,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "469e7ff9-fefe-48cc-b630-9d8214be7e67")
 		(property "Reference" "C301"
@@ -10665,6 +10753,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 134.62 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "1292-0805B225K250CT-ND "
 			(at 134.62 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10844,6 +10943,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 318.77 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "RMCF0805FT4K70CT-ND"
 			(at 318.77 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -11346,6 +11456,17 @@
 				)
 			)
 		)
+		(property "Digikey" "P82.0KCCT-ND"
+			(at 229.87 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "838ff416-0d31-4320-864e-08e4c136f797")
 		)
@@ -11440,6 +11561,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 224.79 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 224.79 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11566,7 +11698,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 327.66 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11622,6 +11754,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 323.85 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 323.85 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11723,6 +11866,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 163.83 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "RMCF0805FT4K70CT-ND"
 			(at 163.83 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12194,6 +12348,17 @@
 				)
 			)
 		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
+			(at 234.95 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2b41672a-ea92-48a5-a2e4-077e4916e75d")
 		)
@@ -12296,6 +12461,17 @@
 				)
 			)
 		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
+			(at 153.67 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "347dd01d-4cee-4529-a805-1076bee7abf1")
 		)
@@ -12333,7 +12509,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 259.08 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12388,6 +12564,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 259.08 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 259.08 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -12629,6 +12816,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 219.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12891,6 +13089,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 304.8 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "497-5235-1-ND "
 			(at 304.8 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13171,6 +13380,17 @@
 				)
 			)
 		)
+		(property "Digikey" "541-5.10KCCT-ND"
+			(at 288.29 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4e342aff-6222-4bd3-b208-ff508367d0d5")
 		)
@@ -13262,6 +13482,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 318.77 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "RMCF0805FT4K70CT-ND"
 			(at 318.77 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -13388,7 +13619,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 160.02 198.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13444,6 +13675,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 156.21 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 156.21 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -13635,6 +13877,17 @@
 				)
 			)
 		)
+		(property "Digikey" "311-1085-1-ND "
+			(at 143.51 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "21f7431f-8aea-47be-af39-9076a59db2aa")
 		)
@@ -13726,6 +13979,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 153.67 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "RNCP0805FTD10K0CT-ND"
 			(at 153.67 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -13996,6 +14260,17 @@
 				)
 			)
 		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
+			(at 214.63 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5d5b4947-5bb9-4c26-8bcc-d069d4de6f36")
 		)
@@ -14098,7 +14373,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c6afb356-8062-4405-acbf-f7d7fe4b10a5")
 		(property "Reference" "C302"
@@ -14168,6 +14443,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 140.97 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "1292-0805B225K250CT-ND "
 			(at 140.97 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -14272,6 +14558,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 199.39 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "1276-1946-1-ND"
 			(at 199.39 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14452,6 +14749,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 162.56 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "RNCP0805FTD10K0CT-ND"
 			(at 162.56 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -14644,6 +14952,17 @@
 				)
 			)
 		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
+			(at 209.55 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cda94258-82a5-48cc-96fa-d202042a9803")
 		)
@@ -14682,7 +15001,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 165.1 198.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14738,6 +15057,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 161.29 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 161.29 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -15041,6 +15371,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 229.87 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 229.87 66.04 0)
 			(hide yes)
 			(show_name no)

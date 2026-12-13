@@ -10194,6 +10194,17 @@
 				)
 			)
 		)
+		(property "Digikey" "490-3994-1-ND"
+			(at 91.44 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c9906b5-e0fc-4cd6-be23-91a16fb7a299")
 		)
@@ -10422,6 +10433,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 109.22 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 109.22 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10669,6 +10691,17 @@
 				)
 			)
 		)
+		(property "Digikey" "490-3994-1-ND"
+			(at 161.29 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ee34211b-16c8-4037-a29a-056d679b065f")
 		)
@@ -10740,6 +10773,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
+			(at 55.88 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10992,6 +11036,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 142.24 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "4713-GMC10X7R104K50NTCT-ND"
 			(at 142.24 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11957,6 +12012,17 @@
 			)
 		)
 		(property "Description" "3.3V CMOS SMD Crystal Clock Oscillator, Abracon"
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "535-ASE-24.000MHZ-L-C-TCT-ND"
 			(at 71.12 139.7 0)
 			(hide yes)
 			(show_name no)

@@ -19222,7 +19222,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "119cee7e-c15d-487e-86d2-381d9cb45da2")
 		(property "Reference" "C137"
@@ -20241,7 +20241,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "3744dc44-5165-4037-b97f-9d15b51f29d3")
 		(property "Reference" "C123"
@@ -26261,6 +26261,17 @@
 				)
 			)
 		)
+		(property "Digikey" "WM7967CT-ND "
+			(at 397.51 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "8610e8fd-f708-45b9-856a-bc0ed010a096")
 		)
@@ -29752,6 +29763,17 @@
 				)
 			)
 		)
+		(property "Digikey" "WM10677-ND"
+			(at 298.45 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "697e4f02-6461-4fd5-8f36-01e88a569768")
 		)
@@ -31906,6 +31928,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 19.05 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "WM12737-ND"
 			(at 19.05 50.8 0)
 			(hide yes)
 			(show_name no)
