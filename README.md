@@ -25,8 +25,7 @@ Our project is outlined as follows:
 - `micromanipulator-board`: Board which contains the control circuitry for the micro manipulator.
 - `power-board`: Contains a few buck converters to step down to logic levels
 - `litho-part-lib`: KiCAD Library for non-standard parts used in this project.
-
-TODO: ADD OPTICAL SIMULATIONS
+- `optics-simulation`: Simulations of the opticas train (unfortunately) using Ansys Zemax. Not needed to replicate the project, but useful if you want to modify the optics.
 
 A brief overview about how the different PCBs connect:
 ![Block Diagram Showcasing How the different PCBs Connect](./docs/electronics-block-diagram.png)
