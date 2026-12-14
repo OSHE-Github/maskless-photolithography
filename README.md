@@ -37,7 +37,7 @@ TODO: PUT LINK HERE
 
 Usage documentation will be provided in the repository once the project is complete.
 
-TODO: ADD LINK TO MICROMANIPULATOR CALCULATIONS HERE
+[Micromanipulator Subsystem Design and Development Report](https://docs.google.com/document/d/1YeQjQ7Fv_ZN-7Qjj036JHdM8M0WB_WJGEkCMTpWNBvc/edit?usp=sharing)
 
 ### Bill of Materials
 
@@ -45,7 +45,7 @@ We use google sheets to track our BOM. It can be found [here](https://docs.googl
 
 ## Project Authors
 - Andrew Kroll <[ajkroll@mtu.edu](mailto:ajkroll@mtu.edu)>
-- Seth Gabory
+- Seth Gabory <[srgabour@mtu.edu](mailto:srgabour@mtu.edu)>
 - Brandon Lam
 - Preston Butcher
 - Isaac Pontier
