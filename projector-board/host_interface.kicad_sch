@@ -9935,7 +9935,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "490-GCM1885C2A120FA16DCT-ND"
 			(at 148.59 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -10177,7 +10177,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32H7B0VBTx"
+		(property "Value" "STM32H7B0VBT6"
 			(at 195.1833 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10234,6 +10234,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 190.5 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "497-STM32H7B0VBT6-ND"
 			(at 190.5 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -13877,7 +13888,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "490-GCM1885C2A120FA16DCT-ND"
 			(at 143.51 105.41 90)
 			(hide yes)
 			(show_name no)
