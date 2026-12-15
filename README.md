@@ -30,7 +30,7 @@ Our project is outlined as follows:
 A brief overview about how the different PCBs connect:
 ![Block Diagram Showcasing How the different PCBs Connect](./docs/electronics-block-diagram.png)
 
-Mechanical design was conducted using Onshape. A work-in-progress model of the device can be found [here](https://cad.onshape.com/documents/e524ce6a261d161e1bc7c6df/w/f3abb14071970a30b045e269/e/aeaf00f2ea2ee6b7d6b5821c?renderMode=0&uiState=6b208363a4559f2ce3059434), with relevant STEP files in TODO: ORGANIZE FOLDERS WITH STEP FILES.
+Mechanical design was conducted using Onshape. A work-in-progress model of the device can be found [here](https://cad.onshape.com/documents/e524ce6a261d161e1bc7c6df/w/f3abb14071970a30b045e269/e/14fc8b3599832e80162bf7e9?renderMode=0&uiState=6b2085c0a4559f2ce3059bb5), with relevant STEP files in TODO: ORGANIZE FOLDERS WITH STEP FILES.
 
 ## Documentation
 
