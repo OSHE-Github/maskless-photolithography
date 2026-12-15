@@ -31,11 +31,11 @@ Our project is outlined as follows:
 A brief overview about how the different PCBs connect:
 ![Block Diagram Showcasing How the different PCBs Connect](./docs/electronics-block-diagram.png)
 
-Mechanical design was conducted using Onshape. A work-in-progress model of the device can be found [here](https://cad.onshape.com/documents/e524ce6a261d161e1bc7c6df/w/f3abb14071970a30b045e269/e/14fc8b3599832e80162bf7e9?renderMode=0&uiState=6b2085c0a4559f2ce3059bb5), with relevant STEP files in TODO: ORGANIZE FOLDERS WITH STEP FILES.
+Mechanical design was conducted using Onshape. A work-in-progress model of the device can be found [here](https://cad.onshape.com/documents/e524ce6a261d161e1bc7c6df/w/f3abb14071970a30b045e269/e/14fc8b3599832e80162bf7e9?renderMode=0&uiState=6b2085c0a4559f2ce3059bb5), with relevant STEP files in `model-files`.
 
 ## Documentation
 
-Usage documentation will be provided in the repository once the project is complete.
+Usage documentation and build instructions will be provided in the repository once the project is complete.
 
 Design history and progress for the micromanipulator can be found in the [Micromanipulator Subsystem Design and Development Report](https://docs.google.com/document/d/1YeQjQ7Fv_ZN-7Qjj036JHdM8M0WB_WJGEkCMTpWNBvc/edit?usp=sharing)
 
