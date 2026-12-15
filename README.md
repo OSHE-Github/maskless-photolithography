@@ -1,9 +1,9 @@
 # Maskless Photolithography
 
-In-progress attempt to create an open source maskless lithography system for less than 1,500 USD. We are presently wrapping up the design stage and will soon begin prototype construction.
+In-progress attempt to create an open source maskless lithography system for less than 2,000 USD. We are presently wrapping up the design stage and will soon begin prototype construction.
 
 ## ⚠️Operational Hazards ⚠️
-Like all lithography systems, this device emits UV light. Do not look directly at UV light, as it may be harmful to your eyes. Additionally, do not look into the objective output under any circumstances. The intensity may be high enough to cause damage regardless of the wavelength.
+Like all lithography systems, this device emits UV light. Guards will be installed to prevent UV exposure, but caution must still be exercised. Do not look directly at UV light, as it may be harmful to your eyes. Additionally, do not look into the objective output under any circumstances. The intensity may be high enough to cause damage regardless of the wavelength.
 
 Note that while the primary UV LED has a peak at 405nm, which is generally considered to be visible, the profile of this LED is such that it can emit light as low as 370nm (but at a much lower intensity).
 
@@ -26,6 +26,7 @@ Our project is outlined as follows:
 - `power-board`: Contains a few buck converters to step down to logic levels
 - `litho-part-lib`: KiCAD Library for non-standard parts used in this project.
 - `optics-simulation`: Simulations of the optics train (unfortunately) using Ansys Zemax. Not needed to replicate the project, but useful if you want to modify the optics.
+- `model-files`: STEP and other CAD files for all relevant components
 
 A brief overview about how the different PCBs connect:
 ![Block Diagram Showcasing How the different PCBs Connect](./docs/electronics-block-diagram.png)
